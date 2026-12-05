@@ -1,3 +1,8 @@
+-- ============================================================
+-- 02. Data load — EURO 2016: 51 matches, 552 players, 108 goals
+-- ============================================================
+USE soccer_db;
+
 SET FOREIGN_KEY_CHECKS=0;
 
 INSERT INTO soccer_country (country_id, country_abbr, country_name) VALUES
@@ -1992,3 +1997,5 @@ VALUES
 (45, 1214, 160302),
 (47, 1208, 160163),
 (47, 1211, 160231);
+
+SET FOREIGN_KEY_CHECKS=1;

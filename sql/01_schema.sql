@@ -1,4 +1,10 @@
-create database soccer_db;
+-- ============================================================
+-- 01. Schema — UEFA EURO 2016 database (MySQL 8)
+-- 18 tables: countries, venues, teams, players, referees, matches,
+-- goals, bookings, substitutions, penalty shootouts
+-- ============================================================
+
+CREATE DATABASE IF NOT EXISTS soccer_db;
 
 use soccer_db;
 
